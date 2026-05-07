@@ -35,7 +35,7 @@ const Footer = () => {
             <h3 className="text-white text-lg font-bold mb-4">Contact Us</h3>
             <ul className="space-y-2">
               <li className="flex items-center text-gray-400">
-                <FaPhoneAlt className="mr-2" /> +256 761 015 269
+                <FaPhoneAlt className="mr-2" /> +256 744 688 477
               </li>
               <li className="flex items-center text-gray-400">
                 <FaEnvelope className="mr-2" /> kainiuinvestments@gmail.com

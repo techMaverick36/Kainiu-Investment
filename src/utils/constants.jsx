@@ -342,8 +342,8 @@ export const contactInfo = [
 	{
 		icon: <FaPhoneAlt className="w-6 h-6 text-red-600" />,
 		title: "Phone",
-		details: ["+256 760 015 269"],
-		action: "tel:+256 760 015 269",
+		details: ["+256 744 688 477"],
+		action: "tel:+256 744 688 477",
 		actionText: "Call Us",
 	},
 	{
